@@ -54,3 +54,7 @@ A much better alternative is to run your tests via the IDE. To do so, you can go
 
 <img width="525" alt="image" src="https://user-images.githubusercontent.com/523560/192153132-0a15d0a5-9298-4f4d-961d-8c832caf43d2.png">
 
+You can then navigate through the test cases within each of the projects inside the repository (i.e., `docs-core`, `docs-web`, `docs-web-common`) and execute individual test cases by using either the run or debug buttons as shown in the image below.
+
+<img width="496" alt="image" src="https://user-images.githubusercontent.com/523560/192153508-76f4e6d7-8c6b-4c4c-bca5-8a1946b21100.png">
+
