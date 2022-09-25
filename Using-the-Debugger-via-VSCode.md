@@ -58,6 +58,10 @@ You can then navigate through the test cases within each of the projects inside 
 
 <img width="496" alt="image" src="https://user-images.githubusercontent.com/523560/192153508-76f4e6d7-8c6b-4c4c-bca5-8a1946b21100.png">
 
+Alternatively, you can go to the source code for a particular test case and right click on the play button next to each test to debug an individual test:
+
+<img width="935" alt="image" src="https://user-images.githubusercontent.com/523560/192153920-53c08b44-d123-498b-a714-c92add25dc9d.png">
+
 **Note if you try to run the test cases for Teedy in this way, you will most likely encounter the following error message in the Problems tab:**
 
 <img width="1204" alt="image" src="https://user-images.githubusercontent.com/523560/192153610-d564c49e-d327-4965-99ee-47e9128df8a7.png">
