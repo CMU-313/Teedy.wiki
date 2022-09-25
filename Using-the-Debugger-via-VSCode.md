@@ -58,3 +58,9 @@ You can then navigate through the test cases within each of the projects inside 
 
 <img width="496" alt="image" src="https://user-images.githubusercontent.com/523560/192153508-76f4e6d7-8c6b-4c4c-bca5-8a1946b21100.png">
 
+**Note if you try to run the test cases for Teedy in this way, you will most likely encounter the following error message in the Problems tab:**
+
+<img width="1204" alt="image" src="https://user-images.githubusercontent.com/523560/192153610-d564c49e-d327-4965-99ee-47e9128df8a7.png">
+
+This build error is caused by a very outdated `docs-android` project. Since we will not interact with the Android app for Teedy in this class, you should not attempt to fix the underlying problem. Instead, you can either (a) simply hit the "Proceed" button in the pop-up message to ignore the build failure in `docs-android`, or, better yet, (b) delete the `docs-android` project from your repository.
+
