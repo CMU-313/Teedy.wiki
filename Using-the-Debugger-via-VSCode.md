@@ -1,0 +1,45 @@
+To begin with, go to the "Run and Debug" tab in VSCode and click on "create a launch.json file", as shown below.
+
+<img width="517" alt="image" src="https://user-images.githubusercontent.com/523560/192151582-9981acc4-3ee7-4ecb-9463-403191b327e5.png">
+
+When asked to select a debugger, choose the Java option from the dropdown menu:
+
+<img width="1172" alt="image" src="https://user-images.githubusercontent.com/523560/192151612-14753d45-fce1-4c3b-b226-e26c04a1d170.png">
+
+
+After selecting the Java option, VSCode should create a `launch.json` file for you, located in a `.vscode` directory at the root of your project. The contents of that file will then be displayed on in your editor:
+
+<img width="1370" alt="image" src="https://user-images.githubusercontent.com/523560/192151675-5e9c5323-8075-4da0-8868-ba7be6e9cb3f.png">
+
+At this point, the debugger will not work as intended with your project: The default Java debugger is intended for traditional Java applications with a standard `static void main` entrypoint. For Teedy however, the application is launched inside of a Jetty web server (via `mvn jetty:run` that is managed by Maven. To allow our more complex application to be debugged, we will change our launch.json configuration to instruct VSCode to connect to a remote debugger running on port 8000. To do so, you can change the contents of your launch.json to those given below:
+
+```json
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Debug (Attach)",
+      "request": "attach",
+      "hostName": "localhost",
+      "projectName": "com.sismics.teedy",
+      "port": 8000
+    }
+  ]
+}
+```
+
+Finally, to use the debugger you will use `mvnDebug` rather than `mvn` to run your commands. For example, to launch Teedy you will execute:
+```
+$ mvnDebug jetty:run
+Preparing to execute Maven in debug mode
+Listening for transport dt_socket at address: 8000
+```
+
+Executing the above command will launch a remote debugger on port 8000. At this point, the application won't launch until a connection has been made to the remote debugger. We can now connect VSCode to the remote debugger by navigating to the "Run and Debug" panel and hitting the play button.
+
+<img width="516" alt="image" src="https://user-images.githubusercontent.com/523560/192152109-2fe092a4-23fd-4ce6-a9ec-d6703dda7e6d.png">
+
+After attaching to the debugger, the Jetty server will resume the launch process and you will now be able to inspect and debug the state of the running application. 
+
+<img width="1727" alt="image" src="https://user-images.githubusercontent.com/523560/192152210-9a0f32f0-ae6f-4773-8140-2510285706ba.png">
