@@ -1,3 +1,12 @@
+Do you want to go beyond the "add a print statement, recompile, and re-run the program" loop when it comes to debugging your programs? If so, interactive debuggers are the answer for you! Interactive debuggers allow you to see exactly what's going on inside your program without recompiling your project, adding extra source code, or leaving your IDE. You can add breakpoints to your program that magically pause your program when it reaches that line. You can then inspect the value of every variable, look at the call stack, and control the execution by stepping through the subsequent instructions.
+
+This is super helpful when you want to figure out exactly why your program is crashing on a particular source code line. Now you can add a breakpoint at that particular line (or just before it) and see what's happening: E.g., you can take a look and see if some of your variables contain values that they shouldn't and work your way backwards through the program to figure out where the corruption took place.
+
+<img width="1726" alt="image" src="https://user-images.githubusercontent.com/523560/192154615-54f7dfbf-d6d5-47f9-83aa-0204bc5e6ded.png">
+
+
+## Configuring VSCode
+
 To begin with, go to the "Run and Debug" tab in VSCode and click on "create a launch.json file", as shown below.
 
 <img width="517" alt="image" src="https://user-images.githubusercontent.com/523560/192151582-9981acc4-3ee7-4ecb-9463-403191b327e5.png">
