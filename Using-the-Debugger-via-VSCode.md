@@ -29,7 +29,9 @@ At this point, the debugger will not work as intended with your project: The def
 }
 ```
 
-Finally, to use the debugger you will use `mvnDebug` rather than `mvn` to run your commands. For example, to launch Teedy you will execute:
+## Launching Teedy with the Debugger
+
+To use the debugger you will use `mvnDebug` rather than `mvn` to run your commands. For example, to launch Teedy you will execute:
 ```
 $ mvnDebug jetty:run
 Preparing to execute Maven in debug mode
@@ -43,3 +45,6 @@ Executing the above command will launch a remote debugger on port 8000. At this 
 After attaching to the debugger, the Jetty server will resume the launch process and you will now be able to inspect and debug the state of the running application. 
 
 <img width="1727" alt="image" src="https://user-images.githubusercontent.com/523560/192152210-9a0f32f0-ae6f-4773-8140-2510285706ba.png">
+
+
+## Debugging Test Cases
