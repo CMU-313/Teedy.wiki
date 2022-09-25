@@ -48,3 +48,9 @@ After attaching to the debugger, the Jetty server will resume the launch process
 
 
 ## Debugging Test Cases
+
+You can also use the debugger when running individual test cases. The least preferable way to run tests is by executing `mvnDebug test` from the [command line](https://mkyong.com/maven/how-to-run-unit-test-with-maven/) (and using the `-Dtest` option to run a specific test).
+A much better alternative is to run your tests via the IDE. To do so, you can go to the Testing tab in VSCode (indicated by the beaker), as shown below.
+
+<img width="525" alt="image" src="https://user-images.githubusercontent.com/523560/192153132-0a15d0a5-9298-4f4d-961d-8c832caf43d2.png">
+
